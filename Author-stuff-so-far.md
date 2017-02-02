@@ -1,0 +1,4 @@
+- The Onion articles don't seem to have authors attributed to them.
+- Klout and FullContact API's both require some pre-existing form of identification in order to query for your target (e.g. Twitter handle, email address).
+- Could use FullContact to query for the company domain (of the company the author is affiliated with) and then present the user with the "bio" of the company.
+- Could use Watson News Explorer API to find an author through an article they have written. This hasn't been tested and I'm not sure if this would work, but it seems possible given how News Explorer works.
