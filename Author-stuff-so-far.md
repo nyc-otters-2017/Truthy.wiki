@@ -1,4 +1,4 @@
-- The Onion articles don't seem to have authors attributed to them.
+- The Onion articles don't seem to have authors attributed to them. (National Report does, but it's possible that other fake news sources don't publish author names. This could be a detectable element in our app - if an article doesn't have an author attributed, it is likely fake or untrustworthy.)
 - Klout and FullContact API's both require some pre-existing form of identification in order to query for your target (e.g. Twitter handle, email address).
 - Could use FullContact to query for the company domain (of the company the author is affiliated with) and then present the user with the "bio" of the company.
 - Could use Watson News Explorer API to find an author through an article they have written. This hasn't been tested and I'm not sure if this would work, but it seems possible given how News Explorer works.
