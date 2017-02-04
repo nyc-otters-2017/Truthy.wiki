@@ -18,3 +18,13 @@ Twinword Text Analysis Bundle API processes text analysis. This API offers vario
 http://stride.ai/texsie/
 Stride.ai TexSIE API allows users to collect data about text found on social media and other sources based on sentiment and machine learning algorithms. API methods allow users to get the sentiment of a document, keywords, sentences, entities, tweet or any kind of text blob. The API can recognize people, cities, organizations and more within text, can determine whether text is positive, negative or neutral, and can generate a short summary of text.
 
+http://text2data.org/Account/Login
+
+http://www.opencalais.com/opencalais-demo/
+for topic?
+
+https://geoparser.io/
+for map?
+
+http://demo.dataninja.net/cue.py
+bigdata
