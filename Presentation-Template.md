@@ -1,11 +1,11 @@
--30s: Hello + Value Proposition
--Hello: 
--Our app does:
--30s: Teaser
--What is on the screen:
--The problem I saw:
--1m: Team member intros
--This is...:
+- 30s: Hello + Value Proposition
+- Hello: 
+- Our app does:
+- 30s: Teaser
+- What is on the screen:
+- The problem I saw:
+- 1m: Team member intros
+- This is...:
 - He is/did/*john cena intro*:
 - 5m: The Story
 - The Challenge:
